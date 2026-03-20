@@ -1,0 +1,2 @@
+transactionId,senderId,receiverId,amount,timestamp
+T1,A100,B200,5000.50,2024-01-10 12:30:00
